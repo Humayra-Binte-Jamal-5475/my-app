@@ -1,3 +1,30 @@
+@import "tailwindcss";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@plugin "daisyui";
+:root {
+  /* Light mode */
+  --bg-gradient-start: #fdf2f8; /* pink-50 */
+  --bg-gradient-end: #eff6ff;   /* blue-50 */
+  --text-color: #111827;        /* gray-900 */
+
+  --navbar-start: #ec4899; /* pink-500 */
+  --navbar-middle: #9333ea; /* purple-600 */
+  --navbar-end: #4f46e5;   /* indigo-600 */
+
+  --footer-bg: #f3f4f6; /* gray-100 */
+}
+
+html.dark {
+  /* Dark mode */
+  --bg-gradient-start: #0f172a; /* slate-900 */
+  --bg-gradient-end: #1e1b4b;   /* indigo-950 */
+  --text-color: #f9fafb;        /* gray-50 */
+
+  --navbar-start: #0c0a09; /* almost black */
+  --navbar-middle: #1e1b4b; /* indigo-950 */
+  --navbar-end: #312e81;   /* indigo-900 */
+
+  --footer-bg: #0f172a; /* slate-900 */
+}
